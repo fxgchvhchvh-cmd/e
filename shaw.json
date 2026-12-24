@@ -1,10 +1,12 @@
 {
-  "totalDevices": 1,
+  "totalDevices": 2,
   "verifiedSessions": [
-    "2230596A-EA41-3369-9385-073355D58085"
+    "2230596A-EA41-3369-9385-073355D58085",
+    "1C646379-1AA5-3603-B40C-2C50AEFCFB98"
   ],
   "source": "DiscordBot",
   "authorizedHardwareIds": [
-    "2230596A-EA41-3369-9385-073355D58085"
+    "2230596A-EA41-3369-9385-073355D58085",
+    "1C646379-1AA5-3603-B40C-2C50AEFCFB98"
   ]
 }
